@@ -1,0 +1,13 @@
+//function calling ,declaration and defination
+
+#include<stdio.h>
+void display();// function declaration 
+int main()
+{ 
+    desplay();// function calling
+   return 0;     
+}
+void display() //function defination
+{
+    printf("hello word!");
+}
